@@ -4,7 +4,7 @@
 
 I'm building my skills in **Software Development and Cybersecurity** through hands-on projects, problem-solving, and continuous learning.
 
-🌐 Portfolio: Explore My Portfolio →
+🌐 **Portfolio:** [Visit My Portfolio →](https://riya-mahto-portfolio.vercel.app/)
 
 ---
 
@@ -40,7 +40,7 @@ A software-based platform designed to support **fuel quantity monitoring, fuel q
 
 The prototype demonstrates how fuel-related verification and compliance processes can be digitized to improve **transparency, traceability, and monitoring**.
 
-🌐 **[Live Web App](https://fuel-guard-jxbte21b7-riyamahto2006-7719.vercel.app)**  
+🌐 **[Live Web App](https://fuel-guard-jxbte21b7-riyamahto2006-7719.vercel.app/)**  
 📂 **[GitHub Repository](https://github.com/RiyaMahto08/FuelGuard)**
 
 ---
@@ -118,6 +118,8 @@ Strengthening programming fundamentals through structured practice of:
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/riyamahto)
+
+🌐 **[Personal Portfolio](https://riya-mahto-portfolio.vercel.app/)**
 
 ---
 
