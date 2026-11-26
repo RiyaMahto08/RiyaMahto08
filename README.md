@@ -4,6 +4,8 @@
 
 I'm building my skills in **Software Development and Cybersecurity** through hands-on projects, problem-solving, and continuous learning.
 
+🌐 Portfolio: Explore My Portfolio →
+
 ---
 
 ## 💻 Software Development
